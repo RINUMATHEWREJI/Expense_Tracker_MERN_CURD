@@ -17,15 +17,18 @@ function Home(){
         <>
         <div className="main-container">
             <h1>Expense Tracker</h1>
+            <div className="logout-container">
+                <button className="logout" onClick={handleLogout}>
+                    Logout
+                </button>
+            </div>
             <div className="amount-container">
                 <h2>Total amount: {total}</h2>
             </div>
             <ExpenseForm />
             <ExpenseList />
         </div>
-        <button onClick={handleLogout}>
-            Logout
-        </button>
+        
         </>
     )
 }
